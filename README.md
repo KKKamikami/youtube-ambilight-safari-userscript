@@ -39,10 +39,13 @@ npm run build
 npm test
 ```
 
-### License & Attribution
+### License & Disclaimer
 
-Licensed under the **MIT License** — see [`LICENSE`](./LICENSE).  
-All credit for the core engine and UI goes to **Wessel Kroos** ([WesselKroos/youtube-ambilight](https://github.com/WesselKroos/youtube-ambilight)).
+- **License & Attribution**: Licensed under the **MIT License** — see [`LICENSE`](./LICENSE). All credit for the core ambient light engine and UI goes to **Wessel Kroos** ([WesselKroos/youtube-ambilight](https://github.com/WesselKroos/youtube-ambilight)).
+- **Unofficial & Non-Affiliation**: This is an independent, unofficial open-source port. It is **not** affiliated with, endorsed by, or sponsored by Google LLC, Apple Inc., or the original author.
+- **Trademarks**: YouTube™ is a trademark of Google LLC. Safari and macOS are trademarks of Apple Inc.
+- **Scope**: This userscript performs purely client-side visual styling (ambient lighting) inside your browser. It does **not** bypass DRM, download copyrighted media, block ads, or circumvent any paywall or access control.
+- **Source-Only & As-Is**: This repository distributes source code and userscript text only (no third-party trademarked icons or prebuilt binaries) and is provided **"AS IS"** without warranty of any kind under the MIT License.
 
 ---
 
@@ -81,7 +84,10 @@ npm run build
 npm test
 ```
 
-### 授權與致謝
+### 授權與免責聲明
 
-本專案採用 **MIT License** 授權，詳見 [`LICENSE`](./LICENSE)。  
-核心流光引擎與設定介面之著作權與功勞歸屬原作者 **Wessel Kroos**（[WesselKroos/youtube-ambilight](https://github.com/WesselKroos/youtube-ambilight)）。
+- **開源授權與致謝**：本專案採用 **MIT License** 授權，詳見 [`LICENSE`](./LICENSE)。核心流光引擎與設定介面之著作權與功勞歸屬原作者 **Wessel Kroos**（[WesselKroos/youtube-ambilight](https://github.com/WesselKroos/youtube-ambilight)）。
+- **非官方聲明**：本專案為獨立的非官方開源移植版，與 Google LLC、Apple Inc. 或原專案作者**無任何從屬、背書或贊助關係**。
+- **商標聲明**：YouTube™ 為 Google LLC 之商標；Safari 與 macOS 為 Apple Inc. 之商標。
+- **功能範圍**：本腳本僅於使用者本機瀏覽器內提供純前端視覺流光效果，**不具備**下載受著作權保護之影音、繞過 DRM、攔截廣告或規避付費／存取權限等功能。
+- **僅含原始碼與免責**：本公開倉庫僅包含原始碼與腳本文字（不含任何第三方商標圖示或預編譯執行檔），並依 MIT License 以「現狀（AS IS）」提供，不附帶任何明示或默示保證。
