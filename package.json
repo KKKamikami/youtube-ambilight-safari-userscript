@@ -1,0 +1,21 @@
+{
+  "name": "youtube-ambilight-safari-userscript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Safari Userscript port of WesselKroos/youtube-ambilight for persistent personal use via Tampermonkey Classic or Userscripts.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "sync-upstream": "test -d upstream/.git && git -C upstream pull --ff-only || git clone --depth 1 https://github.com/WesselKroos/youtube-ambilight.git upstream",
+    "build": "node scripts/build-userscript.mjs",
+    "verify:syntax": "node --check dist/youtube-ambilight-safari.user.js",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "node tests/e2e-webkit.mjs"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "playwright": "^1.66.1",
+    "rollup": "^4.42.0",
+    "sass": "^1.86.0"
+  }
+}
